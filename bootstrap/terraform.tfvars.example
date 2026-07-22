@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars and fill in your GitHub coordinates.
+# (terraform.tfvars itself is gitignored.)
+
+aws_region  = "eu-west-1"
+github_org  = "your-github-username-or-org" # owner of the repo this lab is pushed to
+github_repo = "your-repo-name"              # repo name, without the owner prefix
+
+# The OIDC trust policy is scoped to github_org/github_repo. If you push this
+# lab to a NEW repository, set these to that repo before running `apply`, or
+# GitHub Actions won't be able to assume the role.
